@@ -18,4 +18,4 @@ metadata:
 spec:
   type: library
   owner: ai-platform
-  lifecycle: production
+  lifecycle: deprecated
